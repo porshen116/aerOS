@@ -56,7 +56,144 @@
 - среда рабочего стола: xfce
   
 ---
+## HELPER
 
+- Программа для перевода русского языка на кооманды терминала, уменьшающий время работы с терминала
+  
+---
+
+## Benchmark
+
+- Скрипт для быстрого изменения графики дистрибутива под ваше устройство одним кликом.
+  
+---
+## Пакет программ
+
+alsa-ucm-conf
+alsa-utils
+anacron
+ananicy-cpp
+aptitude
+avahi-daemon
+bc
+blueman
+btrfs-progs
+calamares
+cryptsetup
+cups
+cups-bsd
+cups-client
+curl
+fastfetch
+falkon
+featherpad
+firmware-sof-signed
+ffmpegthumbnailer
+flatpak
+fonts-dejavu
+fonts-liberation
+fonts-noto
+fwupd
+gawk
+genisoimage
+GDebi
+ghostscript
+git
+gparted
+gvfs-backends
+gvfs-fuse
+hplip
+hplip-gui
+htop
+inputattach
+inxi
+iw
+kdialog
+krita
+laptop-detect
+libreoffice-calc
+libreoffice-core
+libreoffice-impress
+libreoffice-qt5
+libreoffice-writer
+lightdm
+lightdm-gtk-greeter
+linux-firmware
+memtest86+
+modemmanager
+mpv
+nano
+network-manager
+network-manager-gnome
+network-manager-openvpn
+nm-tray
+obconf-qt
+orca
+p7zip-full
+partitionmanager
+pastebinit
+pavucontrol-qt
+pcmanfm-qt
+pcmciautils
+picom
+picom-conf
+pinentry-qt
+pipewire
+pipewire-pulse
+libspa-0.2-bluetooth
+qalculate-qt
+qlipper
+qpdfview
+qps
+qterminal
+redshift
+geoclue-2.0
+rfkill
+screengrab
+skanlite
+software-properties-qt
+spice-vdagent
+system-config-printer
+transmission-qt
+ubuntu-drivers-common
+unzip
+usb-creator-kde
+usb-modeswitch
+util-linux-extra
+vim
+vlc
+wireplumber
+wpasupplicant
+x11-utils
+xdg-desktop-portal-lxqt
+xdg-user-dirs
+xfsprogs
+xorg
+zip
+zram-tools
+zsync
+fsearch
+xprintidle
+
+* **aeros-flatpacks:**
+
+
+org.mozilla.firefox
+com.usebottles.bottles
+
+* **aeros-packages-xfce:**
+
+
+xfce4
+xfce4-goodies
+xfce4-power-manager
+xfce4-pulseaudio-plugin
+xfce4-notifyd
+thunar
+thunar-volman
+tumbler
+
+---
 ## Автор и лицензия
 
 * **Автор:** porshen116
