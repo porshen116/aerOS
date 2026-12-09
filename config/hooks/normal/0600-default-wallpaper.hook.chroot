@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+mkdir -p /etc/xdg/xdg-ubuntu/xfce4/xfconf/xfce-perchannel-xml/ /etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/ /etc/skel/.config/pcmanfm-qt/lxqt/
+cat << 'EOW' > /etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-desktop.xml
+<?xml version="1.0" encoding="UTF-8"?>
+<channel name="xfce4-desktop" version="1.0"><property name="backdrop" type="empty"><property name="screen0" type="empty"><property name="monitor0" type="empty"><property name="image-path" type="string" value="/usr/share/backgrounds/aerOS/aeros-wallpaper.png"/><property name="image-style" type="int" value="5"/></property></property></property></channel>
+EOW
+cp /etc/skel/.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-desktop.xml /etc/xdg/xdg-ubuntu/xfce4/xfconf/xfce-perchannel-xml/
+cat << 'EOW' > /etc/skel/.config/pcmanfm-qt/lxqt/settings.conf
+[*.desktop]
+Wallpaper=/usr/share/backgrounds/aerOS/aeros-wallpaper.png
+WallpaperMode=stretch
+EOW

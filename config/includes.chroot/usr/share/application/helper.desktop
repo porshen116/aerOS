@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Помощник aerOS
+Exec=/usr/share/aerOS/helper/HELPER
+Icon=system-help
+Terminal=false
+Categories=Utility;

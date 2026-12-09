@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+if [ -f /usr/sbin/start-stop-daemon.distrib ]; then
+    rm -f /usr/sbin/start-stop-daemon
+fi

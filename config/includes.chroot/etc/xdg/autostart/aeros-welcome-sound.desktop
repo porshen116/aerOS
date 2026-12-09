@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=aerOS Welcome Sound
+Exec=mpv --no-video /usr/share/sounds/aerOS/Hello-Sound.mp3
+Terminal=false
+OnlyShowIn=XFCE;LXQt;
+StartupNotify=false

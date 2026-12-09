@@ -1,0 +1,21 @@
+pcmanfm-qt obconf-qt
+pavucontrol-qt
+nm-tray
+pinentry-qt
+
+picom
+
+qterminal
+qps
+xfce4
+xfce4-goodies
+xfce4-power-manager
+xfce4-pulseaudio-plugin
+xfce4-notifyd
+thunar
+thunar-volman
+tumbler
+kdialog
+zenity
+lightdm
+lightdm-gtk-greeter
